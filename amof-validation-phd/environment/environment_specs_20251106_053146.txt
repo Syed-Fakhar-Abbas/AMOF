@@ -1,0 +1,461 @@
+=====================================
+HARDWARE SPECIFICATIONS
+=====================================
+
+--- CPU Information ---
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        39 bits physical, 48 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               8
+On-line CPU(s) list:                  0-7
+Vendor ID:                            GenuineIntel
+Model name:                           Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+CPU family:                           6
+Model:                                142
+Thread(s) per core:                   2
+Core(s) per socket:                   4
+Socket(s):                            1
+Stepping:                             12
+CPU max MHz:                          4900.0000
+CPU min MHz:                          400.0000
+BogoMIPS:                             4599.93
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust sgx bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities
+Virtualization:                       VT-x
+L1d cache:                            128 KiB (4 instances)
+L1i cache:                            128 KiB (4 instances)
+L2 cache:                             1 MiB (4 instances)
+L3 cache:                             8 MiB (1 instance)
+NUMA node(s):                         1
+NUMA node0 CPU(s):                    0-7
+Vulnerability Gather data sampling:   Mitigation; Microcode
+Vulnerability Itlb multihit:          KVM: Mitigation: VMX disabled
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:   Not affected
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                  Mitigation; Microcode
+Vulnerability Tsx async abort:        Mitigation; TSX disabled
+
+--- CPU Governor Status ---
+powersave
+
+--- Memory Information ---
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi       5.4Gi        18Gi       666Mi       6.9Gi        24Gi
+Swap:             0B          0B          0B
+
+--- Disk Information ---
+NAME          SIZE TYPE MOUNTPOINT                          FSTYPE
+loop0           4K loop /snap/bare/5                        squashfs
+loop1        55.5M loop /snap/core18/2952                   squashfs
+loop2        55.5M loop /snap/core18/2959                   squashfs
+loop3        63.8M loop /snap/core20/2669                   squashfs
+loop4        73.9M loop /snap/core22/2133                   squashfs
+loop5        73.9M loop /snap/core22/2139                   squashfs
+loop6        66.8M loop /snap/core24/1196                   squashfs
+loop7        66.8M loop /snap/core24/1225                   squashfs
+loop8       249.2M loop /snap/firefox/7084                  squashfs
+loop9       249.1M loop /snap/firefox/7177                  squashfs
+loop10      505.1M loop /snap/gnome-42-2204/176             squashfs
+loop11      516.2M loop /snap/gnome-42-2204/226             squashfs
+loop12       91.7M loop /snap/gtk-common-themes/1535        squashfs
+loop13        4.4M loop /snap/hey/1                         squashfs
+loop14       10.1M loop /snap/htop/5181                     squashfs
+loop15      169.1M loop /snap/microk8s/8332                 squashfs
+loop16      169.2M loop /snap/microk8s/8507                 squashfs
+loop17       12.9M loop /snap/snap-store/1113               squashfs
+loop18       12.2M loop /snap/snap-store/1216               squashfs
+loop19       50.8M loop /snap/snapd/25202                   squashfs
+loop20       50.9M loop /snap/snapd/25577                   squashfs
+loop21        500K loop /snap/snapd-desktop-integration/178 squashfs
+loop22        576K loop /snap/snapd-desktop-integration/315 squashfs
+nvme0n1     476.9G disk                                     
+├─nvme0n1p1   512M part /boot/efi                           vfat
+└─nvme0n1p2 476.4G part /                                   ext4
+
+--- Network Interfaces ---
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: wwan0: <POINTOPOINT,NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/none 
+3: enp0s31f6: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state DOWN group default qlen 1000
+    link/ether 90:2e:16:4f:43:ef brd ff:ff:ff:ff:ff:ff
+4: wlp0s20f3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 20:1e:88:95:5f:e7 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.100.89/24 brd 192.168.100.255 scope global dynamic noprefixroute wlp0s20f3
+       valid_lft 85270sec preferred_lft 85270sec
+    inet6 fe80::aaa7:27f:5106:4c2c/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+5: calic4bef1cf1c0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-d3917d00-4ee4-d231-1e6e-a2dd66bf857a
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+6: cali54a3b826147@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-c7c07200-8268-e6e6-d945-6cbcc3d3e3cc
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+7: calid6a89d50b75@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-6e1a633d-7c20-f416-eb6b-4437083feddf
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+8: cali44e5d958d7f@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-8d3bf235-4dd5-d026-8a9f-03206abf37c0
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+9: cali2d8d541469d@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-4c39e09f-03b6-b5bf-a086-c5f2d2b9f51e
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+10: calicd4f599c533@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-e72f0dd6-0675-40b6-1b2d-a039f6f387db
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+11: cali139408f174a@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-393fefc8-0148-c57d-9769-1fd1927b67b2
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+12: calif71d651f95a@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-afa01a24-c4cc-57f4-737f-053468b9f12c
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+13: cali216bea91ca5@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-d9c2cedd-49c0-6480-5e0a-9293e1945c90
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+14: calibc4dfdfe21d@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-39f30baf-df6a-1077-9deb-01a0dd202fe3
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+15: cali89708bc63e7@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-f962a26f-976f-ee99-7c72-efdfcdfe110f
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+16: calicfb3364f29d@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-aebe3401-cf9d-6c1e-6ecc-31781f8cf5f0
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+17: cali8aaebe555f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-46ded993-1eeb-aa35-6548-7e3931f2c893
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+18: calieaab56ffac0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-3bcbec25-7288-0179-8486-ba9433b10ced
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+19: cali8b8941ec5e9@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-1b18731f-f3f7-5dbb-8654-ff5027e8b669
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+20: cali178a254e6cd@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-b08638fe-b99b-c0c1-0a0d-360e65fb88a4
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+21: cali7f67c010a12@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-21e69e74-3c49-51c6-c828-6f225fefdb28
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+22: cali2a8c2476874@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-d1539a47-9c96-eab8-c0ef-0c1e43c0f69c
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+23: cali27f305fdd79@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-c039092f-f626-a9f2-0919-d732531cecf0
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+24: cali02051805d51@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-4add4909-ba7c-95e8-42ac-f20c9728f883
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+25: cali3be44cf1211@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-b0ec141f-97ee-4be4-0126-662138c95ead
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+26: cali04f6ef7d35b@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-92421c0a-513f-9d0e-7f86-0c967aac761e
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+27: calibacc7dd4237@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-c02db934-6d18-5a6d-ed8a-2c8ac9396e7a
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+28: vxlan.calico: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/ether 66:96:08:f5:e7:e6 brd ff:ff:ff:ff:ff:ff
+    inet 10.1.134.128/32 scope global vxlan.calico
+       valid_lft forever preferred_lft forever
+    inet6 fe80::6496:8ff:fef5:e7e6/64 scope link 
+       valid_lft forever preferred_lft forever
+31: calidf5af2cbe75@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-6750f217-8416-e177-0321-4878ea171468
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+32: cali3e435ca42f3@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-ac2b9b94-efa5-45ee-79a2-1b9510fe76a4
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+33: calie5dbda8315f@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-b026fe5b-e6ba-8905-a3b1-a912b20e07cd
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+34: cali9d83bc0d014@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-df9bd9a5-d830-f249-8039-acc9b423eb01
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+35: cali63df7f208e6@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-11dac7c2-68c8-0421-8e10-8b275d9338f3
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+36: cali83ba2db6d86@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-59ea0adb-d982-4479-83b6-a119344ce92b
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+37: cali8c5d9d8aa80@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-ccfb9704-7734-533a-50c3-9bf30e97090a
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+38: calie5b776b42d7@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-05a6f23d-98c8-05de-4847-02128ab176c5
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+39: cali7e30afbcd2a@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-9edc7049-0c46-8356-76cb-444cde759c4f
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+40: cali6fecc154e9e@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1450 qdisc noqueue state UP group default qlen 1000
+    link/ether ee:ee:ee:ee:ee:ee brd ff:ff:ff:ff:ff:ff link-netns cni-e8df8551-8a7f-a8b9-6f75-bbc4487a94d3
+    inet6 fe80::ecee:eeff:feee:eeee/64 scope link 
+       valid_lft forever preferred_lft forever
+
+=====================================
+SOFTWARE SPECIFICATIONS
+=====================================
+
+--- Operating System ---
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+
+--- Kernel Version ---
+6.8.0-86-generic
+
+--- Python Version ---
+Python 3.10.12
+
+--- Python Packages ---
+Package                 Version
+----------------------- ----------------
+absl-py                 2.3.1
+apturl                  0.5.2
+astunparse              1.6.3
+bcrypt                  3.2.0
+blinker                 1.4
+Brlapi                  0.8.3
+certifi                 2020.6.20
+chardet                 4.0.0
+click                   8.0.3
+colorama                0.4.4
+command-not-found       0.3
+contourpy               1.3.2
+cryptography            3.4.8
+cupshelpers             1.0
+cycler                  0.12.1
+dbus-python             1.2.18
+defer                   1.0.6
+distro                  1.7.0
+distro-info             1.1+ubuntu0.2
+duplicity               0.8.21
+fasteners               0.14.1
+flatbuffers             25.9.23
+fonttools               4.60.1
+future                  0.18.2
+gast                    0.6.0
+google-pasta            0.2.0
+grpcio                  1.75.1
+h5py                    3.14.0
+httplib2                0.20.2
+idna                    3.3
+importlib-metadata      4.6.4
+jeepney                 0.7.1
+joblib                  1.5.2
+keras                   3.11.3
+keyring                 23.5.0
+kiwisolver              1.4.9
+language-selector       0.1
+launchpadlib            1.10.16
+lazr.restfulclient      0.14.4
+lazr.uri                1.0.6
+libclang                18.1.1
+lockfile                0.12.2
+louis                   3.20.0
+macaroonbakery          1.3.1
+Mako                    1.1.3
+Markdown                3.9
+markdown-it-py          4.0.0
+MarkupSafe              3.0.3
+matplotlib              3.10.7
+mdurl                   0.1.2
+ml_dtypes               0.5.3
+monotonic               1.6
+more-itertools          8.10.0
+namex                   0.1.0
+netifaces               0.11.0
+numpy                   2.2.6
+oauthlib                3.2.0
+olefile                 0.46
+opt_einsum              3.4.0
+optree                  0.17.0
+packaging               25.0
+pandas                  2.3.3
+paramiko                2.9.3
+pexpect                 4.8.0
+Pillow                  9.0.1
+pip                     22.0.2
+protobuf                6.32.1
+psutil                  7.1.2
+ptyprocess              0.7.0
+pycairo                 1.20.1
+pycups                  2.0.1
+Pygments                2.19.2
+PyGObject               3.42.1
+PyJWT                   2.3.0
+pymacaroons             0.13.0
+PyNaCl                  1.5.0
+pyparsing               3.2.5
+pyRFC3339               1.1
+python-apt              2.4.0+ubuntu4
+python-dateutil         2.9.0.post0
+python-debian           0.1.43+ubuntu1.1
+pytz                    2022.1
+pyxdg                   0.27
+PyYAML                  5.4.1
+reportlab               3.6.8
+requests                2.25.1
+rich                    14.2.0
+scikit-learn            1.7.2
+scipy                   1.15.3
+seaborn                 0.13.2
+SecretStorage           3.3.1
+setuptools              59.6.0
+six                     1.16.0
+systemd-python          234
+tensorboard             2.20.0
+tensorboard-data-server 0.7.2
+tensorflow              2.20.0
+termcolor               3.1.0
+threadpoolctl           3.6.0
+typing_extensions       4.15.0
+tzdata                  2025.2
+ubuntu-drivers-common   0.0.0
+ubuntu-pro-client       8001
+ufw                     0.36.1
+unattended-upgrades     0.1
+urllib3                 1.26.5
+usb-creator             0.3.7
+wadllib                 1.3.6
+Werkzeug                3.1.3
+wheel                   0.37.1
+wrapt                   1.17.3
+xdg                     5
+xkit                    0.0.0
+zipp                    1.0.0
+
+--- MicroK8s Version ---
+MicroK8s v1.33.5 revision 8507
+
+--- MicroK8s Status ---
+microk8s is running
+high-availability: no
+  datastore master nodes: 127.0.0.1:19001
+  datastore standby nodes: none
+addons:
+  enabled:
+    dashboard-ingress    # (community) Ingress definition for Kubernetes dashboard
+    istio                # (community) Core Istio service mesh services
+    community            # (core) The community addons repository
+    dashboard            # (core) The Kubernetes dashboard
+    dns                  # (core) CoreDNS
+    ha-cluster           # (core) Configure high availability on the current node
+    helm                 # (core) Helm - the package manager for Kubernetes
+    helm3                # (core) Helm 3 - the package manager for Kubernetes
+    hostpath-storage     # (core) Storage class; allocates storage from host directory
+    ingress              # (core) Ingress controller for external access
+    metrics-server       # (core) K8s Metrics Server for API access to service metrics
+    observability        # (core) A lightweight observability stack for logs, traces and metrics
+    registry             # (core) Private image registry exposed on localhost:32000
+    storage              # (core) Alias to hostpath-storage add-on, deprecated
+  disabled:
+    argocd               # (community) Argo CD is a declarative continuous deployment for Kubernetes.
+    cilium               # (community) SDN, fast with full network policy
+    cloudnative-pg       # (community) PostgreSQL operator CloudNativePG
+    easyhaproxy          # (community) EasyHAProxy can configure HAProxy automatically based on ingress labels
+    falco                # (community) Cloud-native runtime threat detection tool for Linux and K8s
+    fluentd              # (community) Elasticsearch-Fluentd-Kibana logging and monitoring
+    gopaddle             # (community) Low-Code Kubernetes IDE with AI Co-pilot
+    inaccel              # (community) Simplifying FPGA management in Kubernetes
+    jaeger               # (community) Kubernetes Jaeger operator with its simple config
+    kata                 # (community) Kata Containers is a secure runtime with lightweight VMS
+    keda                 # (community) Kubernetes-based Event Driven Autoscaling
+    knative              # (community) Knative Serverless and Event Driven Applications
+    kubearmor            # (community) Cloud-native runtime security enforcement system for k8s
+    kwasm                # (community) WebAssembly support for WasmEdge (Docker Wasm) and Spin (Azure AKS WASI)
+    linkerd              # (community) Linkerd is a service mesh for Kubernetes and other frameworks
+    microcks             # (community) Open source Kubernetes Native tool for API Mocking and Testing
+    multus               # (community) Multus CNI enables attaching multiple network interfaces to pods
+    nfs                  # (community) NFS Server Provisioner
+    ngrok                # (community) ngrok Ingress Controller instantly adds connectivity, load balancing, authentication, and observability to your services
+    openebs              # (community) OpenEBS is the open-source storage solution for Kubernetes
+    openfaas             # (community) OpenFaaS serverless framework
+    osm-edge             # (community) osm-edge is a lightweight SMI compatible service mesh for the edge-computing.
+    parking              # (community) Static webserver to park a domain. Works with EasyHAProxy.
+    portainer            # (community) Portainer UI for your Kubernetes cluster
+    shifu                # (community) Kubernetes native IoT software development framework.
+    sosivio              # (community) Kubernetes Predictive Troubleshooting, Observability, and Resource Optimization
+    sriov-device-plugin  # (community) SR-IOV Network Device Plugin.
+    stunner              # (community) A Kubernetes media gateway for WebRTC
+    traefik              # (community) traefik Ingress controller
+    trivy                # (community) Kubernetes-native security scanner
+    cert-manager         # (core) Cloud native certificate management
+    cis-hardening        # (core) Apply CIS K8s hardening
+    gpu                  # (core) Alias to nvidia add-on
+    host-access          # (core) Allow Pods connecting to Host services smoothly
+    kube-ovn             # (core) An advanced network fabric for Kubernetes
+    mayastor             # (core) OpenEBS MayaStor
+    metallb              # (core) Loadbalancer for your Kubernetes cluster
+    minio                # (core) MinIO object storage
+    nvidia               # (core) NVIDIA hardware (GPU and network) support
+    prometheus           # (core) Prometheus operator for monitoring and logging
+    rbac                 # (core) Role-Based Access Control for authorisation
+    rook-ceph            # (core) Distributed Ceph storage using Rook
+
+--- kubectl Version ---
+
+--- Docker/Containerd Version ---
+Client:
+  Version:  v1.7.27
+  Revision: 89ace98df983c13452a7d8dbf24401477865c14e
+  Go version: go1.24.8
+
+Server:
+  Version:  v1.7.27
+  Revision: 89ace98df983c13452a7d8dbf24401477865c14e
+  UUID: 3e9dad91-392a-4ce8-9d9c-01d13eb8d5e4
+

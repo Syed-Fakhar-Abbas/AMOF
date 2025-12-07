@@ -1,0 +1,113 @@
+==========================================
+Enhanced Workload Generator v2.1 (Fixed)
+==========================================
+Type: W2
+Run: 2
+Experiment: EXP_HPA_W2_RUN2
+==========================================
+
+Target URL: http://boutique.local
+Adjusted Parameters (with variability):
+  Concurrent Users: 214 (base: 200)
+  QPS: 167 (base: 166)
+  Duration: 5m
+
+[2025-11-22 11:51:34] Starting workload generation
+Starting hey load generator...
+Ramp-up phase...
+Main load phase...
+
+Summary:
+  Total:	31.7301 secs
+  Slowest:	2.4798 secs
+  Fastest:	0.0826 secs
+  Average:	0.3886 secs
+  Requests/sec:	131.6731
+  
+
+Response time histogram:
+  0.083 [1]	|
+  0.322 [1571]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.562 [2181]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.802 [350]	|■■■■■■
+  1.041 [48]	|■
+  1.281 [11]	|
+  1.521 [6]	|
+  1.761 [3]	|
+  2.000 [0]	|
+  2.240 [3]	|
+  2.480 [4]	|
+
+
+Latency distribution:
+  10% in 0.2444 secs
+  25% in 0.2961 secs
+  50% in 0.3591 secs
+  75% in 0.4380 secs
+  90% in 0.5654 secs
+  95% in 0.6625 secs
+  99% in 0.9283 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0826 secs, 2.4798 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0018 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0048 secs
+  resp wait:	0.3863 secs, 0.0817 secs, 2.4794 secs
+  resp read:	0.0022 secs, 0.0000 secs, 0.0567 secs
+
+Status code distribution:
+  [200]	4178 responses
+
+
+
+
+Summary:
+  Total:	240.6744 secs
+  Slowest:	3.9054 secs
+  Fastest:	0.4142 secs
+  Average:	1.2262 secs
+  Requests/sec:	174.2977
+  
+
+Response time histogram:
+  0.414 [1]	|
+  0.763 [800]	|■■
+  1.112 [14210]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.462 [19726]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.811 [6314]	|■■■■■■■■■■■■■
+  2.160 [758]	|■■
+  2.509 [71]	|
+  2.858 [14]	|
+  3.207 [26]	|
+  3.556 [24]	|
+  3.905 [5]	|
+
+
+Latency distribution:
+  10% in 0.9138 secs
+  25% in 1.0421 secs
+  50% in 1.2012 secs
+  75% in 1.3844 secs
+  90% in 1.5629 secs
+  95% in 1.6788 secs
+  99% in 1.9337 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 secs, 0.4142 secs, 3.9054 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0260 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0151 secs
+  resp wait:	1.2222 secs, 0.4140 secs, 3.9049 secs
+  resp read:	0.0038 secs, 0.0000 secs, 0.3041 secs
+
+Status code distribution:
+  [200]	41949 responses
+
+
+
+[2025-11-22 11:56:05] Workload generation completed
+
+==========================================
+Workload W2 Run 2 Completed
+Markers saved to: /tmp/EXP_HPA_W2_RUN2_markers.txt
+==========================================
+[CHAOS] Injecting network latency at 282 seconds

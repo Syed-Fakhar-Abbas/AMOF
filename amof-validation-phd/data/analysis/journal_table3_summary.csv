@@ -1,0 +1,10 @@
+Baseline,Workload,CPU Improvement %,CPU p-value,CPU Significance,Memory Improvement %,Memory p-value,Memory Significance,Latency Improvement %,Latency p-value,Latency Significance
+STATIC,W1,-2.52%,0.239434,ns,-6.13%,0.229468,ns,1.70%,0.844919,ns
+STATIC,W2,-5.52%,0.050351,ns,-5.40%,0.009409,**,2.03%,0.142203,ns
+STATIC,W3,9.54%,0.133087,ns,-3.59%,0.254615,ns,-1.75%,0.545840,ns
+HPA,W1,-19.84%,0.045054,*,2.91%,0.441020,ns,91.43%,0.048413,*
+HPA,W2,-23.15%,0.050462,ns,5.10%,0.012490,*,108.47%,0.011770,*
+HPA,W3,-24.87%,0.128087,ns,7.48%,0.081406,ns,177.57%,0.101454,ns
+RULE_BASED,W1,-21.42%,0.040735,*,0.13%,0.950263,ns,118.55%,0.053724,ns
+RULE_BASED,W2,-25.54%,0.048571,*,3.44%,0.084599,ns,106.89%,0.072640,ns
+RULE_BASED,W3,-27.78%,0.017517,*,6.48%,0.075148,ns,162.88%,0.074213,ns

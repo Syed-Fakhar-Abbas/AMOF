@@ -1,0 +1,108 @@
+{
+  "state_size": 10,
+  "action_size": 7,
+  "features": [
+    "cpu_usage",
+    "memory_gb",
+    "pod_count",
+    "latency_sec",
+    "error_rate",
+    "coupling_score",
+    "cohesion_score",
+    "granularity_score",
+    "design_quality",
+    "dependency_count"
+  ],
+  "actions": [
+    "maintain",
+    "scale_up",
+    "scale_up_by_2",
+    "scale_down",
+    "scale_down_by_2",
+    "scale_to_target_3",
+    "scale_to_target_5"
+  ],
+  "trained_epochs": 100,
+  "training_samples": 5000,
+  "test_accuracy": 25.0,
+  "test_scenarios": 4,
+  "correct_predictions": 1,
+  "average_q_value": 11.006110310554504,
+  "max_q_value": 31.50174903869629,
+  "min_q_value": 1.0004537105560303,
+  "action_distribution": {
+    "maintain": 2,
+    "scale_up": 0,
+    "scale_up_by_2": 0,
+    "scale_down": 0,
+    "scale_down_by_2": 0,
+    "scale_to_target_3": 1,
+    "scale_to_target_5": 1
+  },
+  "test_results": [
+    {
+      "scenario": "High Load + High Coupling",
+      "expected": "scale_up_by_2",
+      "predicted": "scale_to_target_5",
+      "correct": false,
+      "q_values": [
+        3.0730109214782715,
+        2.0163309574127197,
+        0.8200615644454956,
+        -1.388139247894287,
+        -0.18806308507919312,
+        24.43203353881836,
+        31.50174903869629
+      ],
+      "max_q_value": 31.50174903869629
+    },
+    {
+      "scenario": "Low Load + High Cohesion",
+      "expected": "scale_down",
+      "predicted": "maintain",
+      "correct": false,
+      "q_values": [
+        1.0004537105560303,
+        -0.04907223582267761,
+        0.9935659766197205,
+        -0.5048861503601074,
+        -2.2719407081604004,
+        -12.6622953414917,
+        -19.270915985107422
+      ],
+      "max_q_value": 1.0004537105560303
+    },
+    {
+      "scenario": "Normal Load + Good Design",
+      "expected": "maintain",
+      "predicted": "maintain",
+      "correct": true,
+      "q_values": [
+        1.6829345226287842,
+        -0.35692644119262695,
+        0.9342297315597534,
+        -0.39712628722190857,
+        -0.8016887307167053,
+        -5.563968181610107,
+        -13.529475212097168
+      ],
+      "max_q_value": 1.6829345226287842
+    },
+    {
+      "scenario": "Extreme Load",
+      "expected": "scale_to_target_5",
+      "predicted": "scale_to_target_3",
+      "correct": false,
+      "q_values": [
+        4.591992378234863,
+        0.9366974830627441,
+        1.5981637239456177,
+        -0.2728709876537323,
+        0.4330359101295471,
+        9.839303970336914,
+        7.791543483734131
+      ],
+      "max_q_value": 9.839303970336914
+    }
+  ]
+}

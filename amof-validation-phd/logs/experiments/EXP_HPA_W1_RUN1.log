@@ -1,0 +1,66 @@
+==========================================
+Enhanced Workload Generator v2.1 (Fixed)
+==========================================
+Type: W1
+Run: 1
+Experiment: EXP_HPA_W1_RUN1
+==========================================
+
+Target URL: http://boutique.local
+Adjusted Parameters (with variability):
+  Concurrent Users: 97 (base: 100)
+  QPS: 89 (base: 83)
+  Duration: 10m
+
+[2025-11-22 11:25:56] Starting workload generation
+Starting hey load generator...
+
+Summary:
+  Total:	600.4957 secs
+  Slowest:	8.4151 secs
+  Fastest:	0.0442 secs
+  Average:	0.6565 secs
+  Requests/sec:	147.6947
+  
+
+Response time histogram:
+  0.044 [1]	|
+  0.881 [79387]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.718 [8693]	|■■■■
+  2.555 [277]	|
+  3.393 [177]	|
+  4.230 [71]	|
+  5.067 [1]	|
+  5.904 [24]	|
+  6.741 [0]	|
+  7.578 [29]	|
+  8.415 [30]	|
+
+
+Latency distribution:
+  10% in 0.4399 secs
+  25% in 0.5073 secs
+  50% in 0.5996 secs
+  75% in 0.7206 secs
+  90% in 0.8894 secs
+  95% in 1.0498 secs
+  99% in 1.5934 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0442 secs, 8.4151 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0051 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0072 secs
+  resp wait:	0.6530 secs, 0.0413 secs, 8.4053 secs
+  resp read:	0.0035 secs, 0.0000 secs, 0.2795 secs
+
+Status code distribution:
+  [200]	88690 responses
+
+
+
+[2025-11-22 11:35:57] Workload generation completed
+
+==========================================
+Workload W1 Run 1 Completed
+Markers saved to: /tmp/EXP_HPA_W1_RUN1_markers.txt
+==========================================

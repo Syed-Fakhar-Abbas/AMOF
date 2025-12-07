@@ -1,0 +1,4 @@
+# This directory contains raw experiment data (CSV and JSON files)
+# Files are excluded from git due to size
+# Run experiments to generate your own data
+

@@ -1,0 +1,14 @@
+timestamp,experiment,service,action,from_replicas,to_replicas,reason,method,coupling,cohesion,granularity
+2025-11-22T15:59:08.017196,EXP_AMOF_W3_RUN2,recommendationservice,scale_to_target_5,2,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:59:08.252720,EXP_AMOF_W3_RUN2,emailservice,scale_to_target_5,2,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse
+2025-11-22T15:22:23.805739,EXP_AMOF_W1_RUN1,recommendationservice,scale_to_target_5,1,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:22:24.025855,EXP_AMOF_W1_RUN1,cartservice,scale_to_target_5,1,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.9,coarse
+2025-11-22T15:22:24.290310,EXP_AMOF_W1_RUN1,emailservice,scale_to_target_5,1,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse
+2025-11-22T15:54:02.982760,EXP_AMOF_W3_RUN1,recommendationservice,scale_to_target_5,3,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:54:03.248893,EXP_AMOF_W3_RUN1,emailservice,scale_to_target_5,3,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse
+2025-11-22T15:48:59.374254,EXP_AMOF_W2_RUN2,recommendationservice,scale_to_target_5,1,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:48:59.623475,EXP_AMOF_W2_RUN2,emailservice,scale_to_target_5,2,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse
+2025-11-22T15:43:56.152082,EXP_AMOF_W2_RUN1,recommendationservice,scale_to_target_5,2,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:43:56.407338,EXP_AMOF_W2_RUN1,emailservice,scale_to_target_5,2,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse
+2025-11-22T15:33:26.167302,EXP_AMOF_W1_RUN2,recommendationservice,scale_to_target_5,3,5,"DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",DQN,0.1,0.85,coarse
+2025-11-22T15:33:26.445725,EXP_AMOF_W1_RUN2,emailservice,scale_to_target_5,1,5,"DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",DQN,0.0,0.9,coarse

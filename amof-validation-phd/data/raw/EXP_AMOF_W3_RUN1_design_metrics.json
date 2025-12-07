@@ -1,0 +1,42 @@
+{
+  "coupling": {
+    "frontend": 1.0,
+    "cartservice": 0.1,
+    "productcatalogservice": 0.0,
+    "currencyservice": 0.0,
+    "paymentservice": 0.0,
+    "shippingservice": 0.0,
+    "emailservice": 0.0,
+    "checkoutservice": 0.6,
+    "recommendationservice": 0.1,
+    "adservice": 0.0,
+    "redis-cart": 0.0
+  },
+  "cohesion": {
+    "frontend": 0.7,
+    "cartservice": 0.9,
+    "productcatalogservice": 0.95,
+    "currencyservice": 0.95,
+    "paymentservice": 0.9,
+    "shippingservice": 0.9,
+    "emailservice": 0.9,
+    "checkoutservice": 0.6,
+    "recommendationservice": 0.85,
+    "adservice": 0.9,
+    "redis-cart": 1.0
+  },
+  "granularity": {
+    "frontend": "coarse",
+    "cartservice": "coarse",
+    "productcatalogservice": "coarse",
+    "currencyservice": "coarse",
+    "paymentservice": "coarse",
+    "shippingservice": "coarse",
+    "emailservice": "coarse",
+    "checkoutservice": "coarse",
+    "recommendationservice": "coarse",
+    "adservice": "coarse",
+    "redis-cart": "coarse"
+  },
+  "timestamp": "2025-11-22T15:58:13.617231"
+}

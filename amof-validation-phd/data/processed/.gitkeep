@@ -1,0 +1,4 @@
+# This directory contains processed data for ML training
+# Files are excluded from git due to size
+# Run prepare_data_enhanced.py to generate processed data
+

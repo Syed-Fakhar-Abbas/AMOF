@@ -1,0 +1,142 @@
+==========================================
+Enhanced Workload Generator v2.1 (Fixed)
+==========================================
+Type: W3
+Run: 1
+Experiment: EXP_STATIC_W3_RUN1
+==========================================
+
+Target URL: http://boutique.local
+Adjusted Parameters (with variability):
+  Concurrent Users: 291 (base: 300)
+  QPS: 540 (base: 500)
+  Duration: 5m
+
+[2025-11-22 11:15:54] Starting workload generation
+Starting hey load generator...
+Ramp-up phase...
+Main load phase...
+
+Summary:
+  Total:	34.7739 secs
+  Slowest:	4.8208 secs
+  Fastest:	0.6107 secs
+  Average:	1.2964 secs
+  Requests/sec:	51.6479
+  
+
+Response time histogram:
+  0.611 [1]	|
+  1.032 [707]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.453 [694]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.874 [181]	|■■■■■■■■■■
+  2.295 [89]	|■■■■■
+  2.716 [60]	|■■■
+  3.137 [34]	|■■
+  3.558 [2]	|
+  3.979 [3]	|
+  4.400 [22]	|■
+  4.821 [3]	|
+
+
+Latency distribution:
+  10% in 0.8968 secs
+  25% in 0.9951 secs
+  50% in 1.0988 secs
+  75% in 1.3085 secs
+  90% in 1.9990 secs
+  95% in 2.5007 secs
+  99% in 4.0903 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 secs, 0.6107 secs, 4.8208 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0012 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0030 secs
+  resp wait:	1.2817 secs, 0.6084 secs, 4.8206 secs
+  resp read:	0.0146 secs, 0.0000 secs, 0.2986 secs
+
+Status code distribution:
+  [200]	1796 responses
+
+
+
+
+Summary:
+  Total:	240.0049 secs
+  Slowest:	9.0016 secs
+  Fastest:	0.0005 secs
+  Average:	0.4768 secs
+  Requests/sec:	3613.5184
+  
+  Total data:	18559950 bytes
+  Size/request:	134 bytes
+
+Response time histogram:
+  0.001 [1]	|
+  0.901 [123525]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.801 [171]	|
+  2.701 [413]	|
+  3.601 [2052]	|■
+  4.501 [6588]	|■■
+  5.401 [3430]	|■
+  6.301 [1250]	|
+  7.201 [345]	|
+  8.102 [145]	|
+  9.002 [48]	|
+
+
+Latency distribution:
+  10% in 0.0118 secs
+  25% in 0.0157 secs
+  50% in 0.0237 secs
+  75% in 0.0405 secs
+  90% in 2.7849 secs
+  95% in 4.2930 secs
+  99% in 5.6023 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0005 secs, 9.0016 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0243 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0208 secs
+  resp wait:	0.4714 secs, 0.0004 secs, 8.9237 secs
+  resp read:	0.0054 secs, 0.0000 secs, 1.0194 secs
+
+Status code distribution:
+  [200]	14235 responses
+  [502]	123733 responses
+
+Error distribution:
+  [729232]	Get "http://boutique.local": dial tcp 127.0.0.1:80: connect: connection refused
+  [37]	Get "http://boutique.local": dial tcp 127.0.0.1:80: connect: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:48984->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:48998->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49020->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49034->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49048->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49204->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49210->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49220->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49222->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49232->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49246->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49258->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49262->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49272->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49288->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49304->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49310->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49316->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49326->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49340->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49348->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49360->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49362->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49364->127.0.0.1:80: read: connection reset by peer
+  [1]	Get "http://boutique.local": read tcp 127.0.0.1:49378->127.0.0.1:80: read: connection reset by peer
+
+[2025-11-22 11:20:24] Workload generation completed
+
+==========================================
+Workload W3 Run 1 Completed
+Markers saved to: /tmp/EXP_STATIC_W3_RUN1_markers.txt
+==========================================

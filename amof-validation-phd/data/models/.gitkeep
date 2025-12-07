@@ -1,0 +1,5 @@
+# This directory contains trained ML models
+# Model files (.pkl, .pth) are excluded from git due to size
+# Model configurations (.json) are included
+# Run train_rfc_enhanced.py and train_dqn_enhanced.py to train models
+

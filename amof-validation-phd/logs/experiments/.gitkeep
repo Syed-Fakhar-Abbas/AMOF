@@ -1,0 +1,4 @@
+# This directory contains experiment execution logs
+# Log files are excluded from git
+# Logs are generated automatically during experiment execution
+

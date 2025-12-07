@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": "2025-11-22T15:43:56.152082",
+    "experiment": "EXP_AMOF_W2_RUN1",
+    "service": "recommendationservice",
+    "action": "scale_to_target_5",
+    "from_replicas": 2,
+    "to_replicas": 5,
+    "reason": "DQN decision (RFC degradation: True, coupling: 0.10, action: scale_to_target_5)",
+    "method": "DQN",
+    "coupling": 0.1,
+    "cohesion": 0.85,
+    "granularity": "coarse"
+  },
+  {
+    "timestamp": "2025-11-22T15:43:56.407338",
+    "experiment": "EXP_AMOF_W2_RUN1",
+    "service": "emailservice",
+    "action": "scale_to_target_5",
+    "from_replicas": 2,
+    "to_replicas": 5,
+    "reason": "DQN decision (RFC degradation: True, coupling: 0.00, action: scale_to_target_5)",
+    "method": "DQN",
+    "coupling": 0.0,
+    "cohesion": 0.9,
+    "granularity": "coarse"
+  }
+]

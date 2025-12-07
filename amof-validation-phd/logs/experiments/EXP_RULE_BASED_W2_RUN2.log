@@ -1,0 +1,112 @@
+==========================================
+Enhanced Workload Generator v2.1 (Fixed)
+==========================================
+Type: W2
+Run: 2
+Experiment: EXP_RULE_BASED_W2_RUN2
+==========================================
+
+Target URL: http://boutique.local
+Adjusted Parameters (with variability):
+  Concurrent Users: 214 (base: 200)
+  QPS: 167 (base: 166)
+  Duration: 5m
+
+[2025-11-22 12:32:35] Starting workload generation
+Starting hey load generator...
+Ramp-up phase...
+Main load phase...
+
+Summary:
+  Total:	31.7144 secs
+  Slowest:	2.2484 secs
+  Fastest:	0.0564 secs
+  Average:	0.4013 secs
+  Requests/sec:	127.7654
+  
+
+Response time histogram:
+  0.056 [1]	|
+  0.276 [601]	|■■■■■■■■■
+  0.495 [2692]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.714 [606]	|■■■■■■■■■
+  0.933 [85]	|■
+  1.152 [38]	|■
+  1.372 [21]	|
+  1.591 [3]	|
+  1.810 [2]	|
+  2.029 [2]	|
+  2.248 [1]	|
+
+
+Latency distribution:
+  10% in 0.2552 secs
+  25% in 0.3038 secs
+  50% in 0.3762 secs
+  75% in 0.4569 secs
+  90% in 0.5817 secs
+  95% in 0.6715 secs
+  99% in 1.0509 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0564 secs, 2.2484 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0025 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0026 secs
+  resp wait:	0.3990 secs, 0.0552 secs, 2.2483 secs
+  resp read:	0.0023 secs, 0.0000 secs, 0.0721 secs
+
+Status code distribution:
+  [200]	4052 responses
+
+
+
+
+Summary:
+  Total:	240.7631 secs
+  Slowest:	3.7236 secs
+  Fastest:	0.3397 secs
+  Average:	1.2243 secs
+  Requests/sec:	174.5326
+  
+
+Response time histogram:
+  0.340 [1]	|
+  0.678 [225]	|
+  1.016 [9029]	|■■■■■■■■■■■■■■■■■
+  1.355 [21086]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.693 [9661]	|■■■■■■■■■■■■■■■■■■
+  2.032 [1670]	|■■■
+  2.370 [246]	|
+  2.708 [45]	|
+  3.047 [25]	|
+  3.385 [29]	|
+  3.724 [4]	|
+
+
+Latency distribution:
+  10% in 0.9124 secs
+  25% in 1.0370 secs
+  50% in 1.1982 secs
+  75% in 1.3809 secs
+  90% in 1.5608 secs
+  95% in 1.6872 secs
+  99% in 1.9964 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 secs, 0.3397 secs, 3.7236 secs
+  DNS-lookup:	0.0001 secs, 0.0000 secs, 0.0290 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0144 secs
+  resp wait:	1.2203 secs, 0.3395 secs, 3.7221 secs
+  resp read:	0.0038 secs, 0.0000 secs, 0.2729 secs
+
+Status code distribution:
+  [200]	42021 responses
+
+
+
+[2025-11-22 12:37:06] Workload generation completed
+
+==========================================
+Workload W2 Run 2 Completed
+Markers saved to: /tmp/EXP_RULE_BASED_W2_RUN2_markers.txt
+==========================================
